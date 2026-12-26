@@ -29,7 +29,7 @@ Why is this step here? Who is it for? What happens if we remove it? That last on
 
 I read other people's code to see how it works. Sometimes I find out how it doesn't.
 
-<a href="https://github.com/search?q=author%3Athatditsyboy+is%3Amerged+-user%3Athatditsyboy&type=pullrequests"><img src="assets/ricochet.svg" width="100%" alt="30 merged, 10 projects. A thrown shield bounces off projects with merged pull requests: Vexa 6, Future AGI 4, Open Design 3, cognee 2, Kana Dojo 1, and 14 across five more."></a>
+<a href="https://github.com/search?q=author%3Athatditsyboy+is%3Amerged+-user%3Athatditsyboy&type=pullrequests"><img src="assets/skyline.svg" width="100%" alt="A night skyline of 10 projects, taller for more GitHub stars, with 30 lit windows, one per merged pull request: Open Design 3, Future AGI 4, Kana Dojo 1, Vexa 6, cognee community 2, EaseMotion CSS 4, openextract 2, StelloPay 1, dev_setup 6, databricks.nvim 1. Under construction, in review and not merged yet: Pipecat 3, Air 1, TanStack Router 1, Tortoise ORM 1, Spliit 1."></a>
 
 **30 pull requests merged into 10 projects that aren't mine**, at last count. A few favourites:
 
@@ -38,6 +38,10 @@ I read other people's code to see how it works. Sometimes I find out how it does
 - **[cognee](https://github.com/topoteretes/cognee-community/pull/139)** &nbsp;A search was scoring its best matches as its worst. Now the best ones come first.
 - **[Open Design](https://github.com/nexu-io/open-design/pull/4631)** &nbsp;The privacy page said tracking was off by default. It was on. I corrected the page.
 - **[Kana Dojo](https://github.com/lingdojo/kana-dojo/pull/21447)** &nbsp;Added a theme called Firefly Field. Not every mission needs a villain.
+
+**Also merged into:** [EaseMotion CSS](https://github.com/SAPTARSHI-coder/EaseMotion-css) · [dev_setup](https://github.com/TaH00R/dev_setup) · [openextract](https://github.com/Mellow-Artificial-Intelligence/openextract) · [StelloPay](https://github.com/Stellopay/stellopay-core) · [databricks.nvim](https://github.com/Vahor/databricks.nvim)
+
+**Waiting for a verdict:** [Pipecat](https://github.com/pipecat-ai/pipecat) · [Air](https://github.com/air-verse/air) · [TanStack Router](https://github.com/TanStack/router) · [Tortoise ORM](https://github.com/tortoise/tortoise-orm) · [Spliit](https://github.com/spliit-app/spliit). [See what's open right now →](https://github.com/search?q=author%3Athatditsyboy+is%3Aopen+-user%3Athatditsyboy&type=pullrequests)
 
 ### Why bother with a stranger's bug?
 
@@ -67,7 +71,7 @@ It breaks your code on purpose and shows you which breaks your tests slept throu
 
 ## Words from the captain
 
-<img src="assets/quotes.svg" width="100%" alt="Rotating Captain America quotes, each with a footnote: I can do this all day (also me, on review round four). On your left. Language! I'm just a kid from Brooklyn. I understood that reference. The price of freedom is high. Whatever it takes.">
+<img src="assets/captain.svg" width="100%" alt="Fourteen rotating Captain America quotes, each with a footnote. It starts with: I can do this all day. Also me, on review round four.">
 
 <br>
 
