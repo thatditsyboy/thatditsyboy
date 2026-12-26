@@ -1,4 +1,4 @@
-<img src="assets/cover.svg" width="100%" alt="Comic cover: The First Contributor. A determined pixel hero in a blue cowl throws a round shield at a small red bug. Sees bug. Throws shield. Opens pull request.">
+<img src="assets/cover.svg" width="100%" alt="Comic cover: Captain Curious. A determined pixel hero in a blue cowl throws a round shield at a small red bug. Asks why. Finds the bug. Ships the fix.">
 
 ## I'm Abhishek, a product manager with a curiosity problem.
 
