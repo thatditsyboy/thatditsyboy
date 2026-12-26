@@ -1,23 +1,76 @@
-# 💫 About Me:
-🔭 I’m currently working on: AI-powered customer segmentation, and developing a travel-tech product for empowering travel agents.<br><br>✨ I’m looking to collaborate on: Data analytics, machine learning models, and innovative applications of AI.<br><br>🌱 I’m currently learning: Advanced LangChain integrations, Gradio-based chatbot development, and AI-driven insights for personalized marketing.<br><br>💬 Ask me about: Machine learning, AI-powered data interfaces, DSA problem-solving, or hackathons.<br><br>⚡ Fun fact: I’m a big believer in blending data and creativity to build solutions that inspire and empower!
+<img src="assets/cover.svg" width="100%" alt="Comic cover: The First Contributor. A determined pixel hero in a blue cowl throws a round shield. Sees bug. Throws shield. Opens pull request.">
 
+### I'm Abhishek, a product manager who keeps turning up in other people's repos.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishek-sarkar1301) 
+With fixes, usually.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=thatditsyboy&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=thatditsyboy&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=thatditsyboy&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+The face is real, by the way. GitHub hands every new account a random pattern, and mine came out as two eyes and a very determined mouth. The cowl was the obvious next step.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+<br>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=thatditsyboy&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## The missions
+
+<a href="https://github.com/search?q=author%3Athatditsyboy+is%3Amerged+-user%3Athatditsyboy&type=pullrequests"><img src="assets/ricochet.svg" width="100%" alt="A thrown shield bounces off the projects with merged fixes: Vexa 6, Future AGI 4, Open Design 3, cognee 2, Kana Dojo 1, and 14 across five more."></a>
+
+**30 pull requests merged into 10 projects that aren't mine**, at last count. A few favourites:
+
+- **[Vexa](https://github.com/Vexa-ai/vexa)** &nbsp;A limit of zero bots meant *unlimited* bots. Now zero means zero.
+- **[Future AGI](https://github.com/future-agi/future-agi)** &nbsp;You picked a custom voice and got the fallback one. Now you get yours.
+- **[cognee](https://github.com/topoteretes/cognee-community)** &nbsp;A search was scoring its best matches as its worst. It has been turned the right way up.
+- **[Open Design](https://github.com/nexu-io/open-design)** &nbsp;The privacy page didn't match what the app does. Now it tells the truth.
+- **[Kana Dojo](https://github.com/lingdojo/kana-dojo)** &nbsp;Added a theme called Firefly Field. Not every mission needs a villain.
+
+<br>
+
+## Equipment from the lab
+
+<a href="https://thatditsyboy.github.io/simulate-anything/"><img src="assets/simulate.svg" width="100%" alt="Simulate Anything. Run your plan 1,000 times before you promise a date."></a>
+
+Will we ship in time? Will my savings last? Ask, press play, and watch it go wrong safely. **[Play with it in your browser →](https://thatditsyboy.github.io/simulate-anything/)**
+
+<a href="https://github.com/thatditsyboy/rowripple"><img src="assets/rowripple.svg" width="100%" alt="RowRipple. Click in an app. See which rows changed in its database."></a>
+
+For the moment an app says "all good" and you'd like a second opinion. Try `npx rowripple demo`. **[See the code →](https://github.com/thatditsyboy/rowripple)**
+
+<a href="https://github.com/thatditsyboy/wouldfail"><img src="assets/wouldfail.svg" width="100%" alt="wouldfail. Your tests are green. Would they notice a bug?"></a>
+
+It breaks your code on purpose and tells you which tests slept through it. Still in training, so expect a pre-release. **[Watch it grow →](https://github.com/thatditsyboy/wouldfail)**
+
+<br>
+
+## Words from the captain
+
+<img src="assets/quotes.svg" width="100%" alt="Rotating Captain America quotes with footnotes, starting with: I can do this all day. Also me, on review round four.">
+
+<br>
+
+## Why bother with a stranger's bug
+
+Somewhere, a person hit a problem, wrote it down carefully, and pressed submit. Then they waited, not sure anyone would read it.
+
+I like being the reason they get a notification.
+
+Most people will never notice the fix. The thing just quietly works now, for someone I'll never meet. **I can't think of a better use for a shield.**
+
+<br>
+
+<details>
+<summary><b>Origin story</b> (before the serum)</summary>
+<br>
+
+Every hero has a skinny phase. Mine is still public:
+
+- Taught a computer to [watch tennis](https://github.com/thatditsyboy/Tennis-Match-Analysis-Using-Computer-Vision)
+- Taught another to [recognise faces](https://github.com/thatditsyboy/Face_Recognizer)
+- Talked to databases [in plain English](https://github.com/thatditsyboy/SQLInsight)
+- Sorted credit card customers [into groups](https://github.com/thatditsyboy/Customer-Segmentation-Model)
+- Made [a fitness site](https://github.com/thatditsyboy/FitFolio) in 2023, which is where all this started
+
+</details>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=thatditsyboy&icon=10&color=0)](https://visitcount.itsvg.in)
 
+<p align="center">
+  <b>Got a bug nobody's picked up? <a href="https://www.linkedin.com/in/abhishek-sarkar1301/">Send up a signal.</a></b><br>
+  <sub>Wrong superhero. Same energy.</sub>
+</p>
